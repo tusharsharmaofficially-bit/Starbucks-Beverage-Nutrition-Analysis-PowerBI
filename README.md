@@ -148,4 +148,4 @@ This portfolio represents my ongoing learning journey and commitment to becoming
 
 ### Connect With Me
 
-📧 **Email:** tusharsharma.officially@gmail.com
+📧 **Email:** tusharsharma.officially@gmail.com 
