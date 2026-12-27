@@ -1,2 +1,2 @@
 # Starbucks-Beverage-Nutrition-Analysis-PowerBI
-![](https://github.com/tusharsharmaofficially-bit/electric-vehicle-data-analysis-tableau/blob/main/Screenshot%20dashboard.png)
+![](https://github.com/tusharsharmaofficially-bit/Starbucks-Beverage-Nutrition-Analysis-PowerBI/blob/main/Starbucks%20Dashboard%20Screenshot%20.png)
